@@ -4,7 +4,7 @@ A custom, fully interactive iOS toggle component built with SwiftUI.
 
 ## Overview
 
-This project provides a highly polished `Toggler` view that mimics the native iOS toggle behavior but adds custom animations, haptics, and a "squish" effect during interaction. It is designed to be a drop-in replacement or a reference for building custom controls in SwiftUI.
+This project provides a highly polished `Toggler` view that preserves the timeless, classic iOS toggle aesthetic.
 
 ## Features
 
